@@ -1,2 +1,2 @@
 # sujis-pickles
-Suji’s Pickles and Snacks is a homemade food business website showcasing a variety of veg pickles, non-veg pickles, karam podulu, hot snacks, and sweet items. This website is built using HTML and hosted as a static site. It allows customers to view products with images and prices and place orders. .
+Suji’s Pickles and Snacks is a homemade food business website showcasing a variety of veg pickles, non-veg pickles, karam podulu, hot snacks, and sweet items.All the items are made with love and hygiene.They are made in aunthetic andhra style.They are made with moderate spice levels so that even kids can enjoy while eating.
